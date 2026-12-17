@@ -12,7 +12,7 @@ It also includes interactive web applications I built out of personal interest a
 
 | # | Project | Area | Key Methods |
 |---|---------|------|-------------|
-| 🚧 | [Mapping Global Aquaculture Ponds](#mapping-global-aquaculture-ponds--satellite-imagery--machine-learning-in-progress) *(in progress)* | Remote Sensing · Computer Vision | Sentinel-1/2, Earth Foundation Models, Multimodal LLM Validation |
+| 0 | [Mapping Global Aquaculture Ponds](#0-mapping-global-aquaculture-ponds--satellite-imagery--machine-learning) | Remote Sensing · Geospatial ML | Sentinel-1/2, AlphaEarth, Random Forest, LightGBM, Spatial Cross-Validation |
 | 1 | [AI for Justice: Detecting Patterns in Wrongful Convictions](#1-ai-for-justice-detecting-patterns-in-wrongful-convictions) | NLP · Classification | Kernel SSNMF, LLM Embeddings, SVM |
 | 2 | [Machine Learning Analysis of Lyme Disease Data](#2-machine-learning-analysis-of-lyme-disease-data) | Health ML · Network Analysis | NMF, Anomaly Detection, Community Detection |
 | 3 | [Predicting Health Insurance Premiums](#3-predicting-health-insurance-premiums--regression-modeling--feature-selection) | Regression · Feature Selection | Lasso, RFE, SVR, Neural Networks, Clustered Linear Regression |
@@ -21,27 +21,27 @@ It also includes interactive web applications I built out of personal interest a
 
 ---
 
-### 0. Mapping Global Aquaculture Ponds — Satellite Imagery & Machine Learning (In Progress)
+### 0. Mapping Global Aquaculture Ponds — Satellite Imagery & Machine Learning
 
-🚧 **Status: In progress (Fall 2026, ICME Xplore)**
+**Focus:** Geospatial Machine Learning · Remote Sensing · Earth Foundation Models · Model Evaluation
 
-**Focus:** Remote Sensing · Machine Learning · Computer Vision · Earth Foundation Models · Multimodal LLMs
+As part of Stanford's ICME Xplore program, I worked in a three-person team with researchers from the **Stanford Doerr School of Sustainability** to map aquaculture ponds using satellite imagery. Understanding where aquaculture expands is important for studying food production, land-use change, and coastal ecosystem loss.
 
-Part of a three-person team developing a scalable machine learning workflow to detect and map **land-based aquaculture ponds** from satellite imagery, under the guidance of mentors from the Stanford Doerr School of Sustainability. Aquaculture supplies a growing share of the world's aquatic food, but the global spatial distribution of its ponds remains poorly documented, which limits our ability to track its expansion and its relationships with land-use change, biodiversity, and water resources.
+We harmonized **four published aquaculture datasets** into a common 10-meter grid and compared engineered Sentinel-1/2 features with **Google AlphaEarth embeddings** for pixel-level classification. We also constructed an independent evaluation dataset of **12 manually annotated sites across six continents** to assess how well the models generalized to new geographic regions.
 
-The project aims to produce a **high-resolution global map of aquaculture ponds** with confidence estimates and a reproducible pipeline, building on existing aquaculture datasets, **Sentinel-1 and Sentinel-2** imagery, and representations from **Earth foundation models**.
+LightGBM achieved an **F1 score of 0.934 in spatial cross-validation and 0.953 on the development set**. However, independent evaluation revealed substantial overprediction around natural water bodies, highlighting the importance of spatial context and label quality in large-scale geospatial modeling.
 
-**What we're building**
+**My contributions**
 
-* Training labels built from **pixel-level agreement** across existing aquaculture maps, with disagreements flagged for review
-* A baseline using spectral, temporal, and geometric features, followed by an **Earth foundation model** for pond detection and segmentation
-* A **multimodal LLM validation stage** to reduce false positives from look-alike features such as rice fields, salt pans, and reservoirs
-* Evaluation on **geographically separated regions** using precision, recall, F1 score, and IoU
+- Implemented and evaluated **LightGBM** using 64-dimensional AlphaEarth embeddings, benchmarking its performance against Random Forest under consistent training and evaluation conditions
+- Conducted **5-fold spatial cross-validation** and **leave-one-region-out (LORO) evaluation** to assess geographic generalization and distribution shifts
+- Investigated targeted negative sampling to reduce false positives, improving river and reservoir specificity from **75% to 95%** in Rondônia, Brazil, while quantifying the associated decline in pond recall
+- Developed manual annotation guidelines and contributed to the construction of an independent geospatial test dataset using **QGIS**
+- Analyzed regional prediction errors and identified limitations of pixel-level classification for distinguishing aquaculture ponds from other water bodies
 
-**Tech:** Remote Sensing · Sentinel-1/2 · Earth Foundation Models · Image Segmentation · Multimodal LLMs
+**Tech:** Python · LightGBM · scikit-learn · Google Earth Engine · AlphaEarth · Sentinel-1/2 · QGIS · Spatial Cross-Validation
 
-📁 **[Project Folder](https://github.com/xiangdilin/portfolio/tree/main/projects/aquaculture-mapping)** · 📄 **[Proposal](./projects/aquaculture-mapping/Project_Proposal.pdf)**
-
+📁 [Project Repo](./projects/aquaculture-mapping/) · 📄 [Full Report](./projects/aquaculture-mapping/report.pdf)
 ---
 
 ### 1. AI for Justice: Detecting Patterns in Wrongful Convictions

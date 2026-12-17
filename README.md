@@ -41,7 +41,8 @@ LightGBM achieved an **F1 score of 0.934 in spatial cross-validation and 0.953 o
 
 **Tech:** Python · LightGBM · scikit-learn · Google Earth Engine · AlphaEarth · Sentinel-1/2 · QGIS · Spatial Cross-Validation
 
-📁 [Project Repo](./projects/aquaculture-mapping/) · 📄 [Full Report](./projects/aquaculture-mapping/report.pdf)
+📁 **[Project Repo](./projects/aquaculture-mapping/)** · 📄 **[Full Report](./projects/aquaculture-mapping/report.pdf)**
+
 ---
 
 ### 2. AI for Justice: Detecting Patterns in Wrongful Convictions

@@ -8,20 +8,20 @@ It also includes interactive web applications I built out of personal interest a
 
 ## Projects
 
-> **Research & coursework.** Each project includes a full writeup (PDF), and some include code. 🚧 marks ongoing work.
+> **Research & coursework.** Each project includes a full writeup (PDF), and some include code.
 
 | # | Project | Area | Key Methods |
 |---|---------|------|-------------|
-| 0 | [Mapping Global Aquaculture Ponds](#0-mapping-global-aquaculture-ponds--satellite-imagery--machine-learning) | Remote Sensing · Geospatial ML | Sentinel-1/2, AlphaEarth, Random Forest, LightGBM, Spatial Cross-Validation |
-| 1 | [AI for Justice: Detecting Patterns in Wrongful Convictions](#1-ai-for-justice-detecting-patterns-in-wrongful-convictions) | NLP · Classification | Kernel SSNMF, LLM Embeddings, SVM |
-| 2 | [Machine Learning Analysis of Lyme Disease Data](#2-machine-learning-analysis-of-lyme-disease-data) | Health ML · Network Analysis | NMF, Anomaly Detection, Community Detection |
-| 3 | [Predicting Health Insurance Premiums](#3-predicting-health-insurance-premiums--regression-modeling--feature-selection) | Regression · Feature Selection | Lasso, RFE, SVR, Neural Networks, Clustered Linear Regression |
-| 4 | [Temporal Avian Contact Networks](#4-temporal-avian-contact-networks--community-detection--epidemic-simulation) | Network Science | Louvain, Leiden, WSSNMTF, Epidemic Simulation |
-| 5 | [Artificial Painting Toolbox](#5-artificial-painting-toolbox--image-processing-in-matlab) | Image Processing | Histogram Analysis, Filtering, Edge Detection |
+| 1 | [Mapping Global Aquaculture Ponds](#0-mapping-global-aquaculture-ponds--satellite-imagery--machine-learning) | Remote Sensing · Geospatial ML | Sentinel-1/2, AlphaEarth, Random Forest, LightGBM, Spatial Cross-Validation |
+| 2 | [AI for Justice: Detecting Patterns in Wrongful Convictions](#1-ai-for-justice-detecting-patterns-in-wrongful-convictions) | NLP · Classification | Kernel SSNMF, LLM Embeddings, SVM |
+| 3 | [Machine Learning Analysis of Lyme Disease Data](#2-machine-learning-analysis-of-lyme-disease-data) | Health ML · Network Analysis | NMF, Anomaly Detection, Community Detection |
+| 4 | [Predicting Health Insurance Premiums](#3-predicting-health-insurance-premiums--regression-modeling--feature-selection) | Regression · Feature Selection | Lasso, RFE, SVR, Neural Networks, Clustered Linear Regression |
+| 5 | [Temporal Avian Contact Networks](#4-temporal-avian-contact-networks--community-detection--epidemic-simulation) | Network Science | Louvain, Leiden, WSSNMTF, Epidemic Simulation |
+| 6 | [Artificial Painting Toolbox](#5-artificial-painting-toolbox--image-processing-in-matlab) | Image Processing | Histogram Analysis, Filtering, Edge Detection |
 
 ---
 
-### 0. Mapping Global Aquaculture Ponds — Satellite Imagery & Machine Learning
+### 1. Mapping Global Aquaculture Ponds — Satellite Imagery & Machine Learning
 
 **Focus:** Geospatial Machine Learning · Remote Sensing · Earth Foundation Models · Model Evaluation
 
@@ -44,7 +44,7 @@ LightGBM achieved an **F1 score of 0.934 in spatial cross-validation and 0.953 o
 📁 [Project Repo](./projects/aquaculture-mapping/) · 📄 [Full Report](./projects/aquaculture-mapping/report.pdf)
 ---
 
-### 1. AI for Justice: Detecting Patterns in Wrongful Convictions
+### 2. AI for Justice: Detecting Patterns in Wrongful Convictions
 
 **Focus:** Machine Learning · NLP · LLM Embeddings · Dimensionality Reduction · Classification
 
@@ -65,7 +65,7 @@ I implemented and evaluated **Semi-NMF, Convex NMF, SSNMF, and Kernel SSNMF**, i
 
 ---
 
-### 2. Machine Learning Analysis of Lyme Disease Data
+### 3. Machine Learning Analysis of Lyme Disease Data
 
 **Focus:** Machine Learning · NMF · Classification · Anomaly Detection · Network Analysis
 
@@ -85,7 +85,7 @@ NMF was used to uncover latent patterns in symptoms and identify factors associa
 
 ---
 
-### 3. Predicting Health Insurance Premiums — Regression Modeling & Feature Selection
+### 4. Predicting Health Insurance Premiums — Regression Modeling & Feature Selection
 
 **Focus:** Machine Learning · Regression · Feature Selection · Data Visualization · Network Analysis
 
@@ -107,7 +107,7 @@ We compared **k-NN, Linear Regression, Support Vector Regression, Neural Network
 
 ---
 
-### 4. Temporal Avian Contact Networks — Community Detection & Epidemic Simulation
+### 5. Temporal Avian Contact Networks — Community Detection & Epidemic Simulation
 
 **Focus:** Network Science · Community Detection · Temporal Networks · Epidemic Simulation
 
@@ -130,7 +130,7 @@ The project combined **Louvain and Leiden community detection**, multilayer **WS
 
 ---
 
-### 5. Artificial Painting Toolbox — Image Processing in MATLAB
+### 6. Artificial Painting Toolbox — Image Processing in MATLAB
 
 **Focus:** Image Processing · Computer Vision · Mathematical Modeling
 

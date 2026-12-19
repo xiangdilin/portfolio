@@ -25,7 +25,7 @@ It also includes interactive web applications I built out of personal interest a
 
 **Focus:** Geospatial Machine Learning · Remote Sensing · Earth Foundation Models · Model Evaluation
 
-As part of Stanford's ICME Xplore program, I worked in a three-person team with researchers from the **Stanford Doerr School of Sustainability** to map aquaculture ponds using satellite imagery. Understanding where aquaculture expands is important for studying food production, land-use change, and coastal ecosystem loss.
+Understanding where aquaculture expands is important for studying food production, land-use change, and coastal ecosystem loss. I worked in a three-person team with researchers from the **Stanford Doerr School of Sustainability** to map aquaculture ponds using satellite imagery. 
 
 We harmonized **four published aquaculture datasets** into a common 10-meter grid and compared engineered Sentinel-1/2 features with **Google AlphaEarth embeddings** for pixel-level classification. We also constructed an independent evaluation dataset of **12 manually annotated sites across six continents** to assess how well the models generalized to new geographic regions.
 

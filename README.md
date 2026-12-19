@@ -62,7 +62,7 @@ I implemented and evaluated **Semi-NMF, Convex NMF, SSNMF, and Kernel SSNMF**, i
 
 **Tech:** Python · Machine Learning · Dimensionality Reduction · Kernel Methods · LLM Embeddings · SVM
 
-📁 **[Project Repo](https://github.com/xiangdilin/ai-for-justice)** · 📄 **[Full Report](https://github.com/xiangdilin/ai-for-justice/report.pdf)** · 📦 **[kernel-ssnmf Package](./projects/ai-for-justice/kernel_ssnmf)** (algorithms only, synthetic data)
+📁 **[Project Repo](https://github.com/xiangdilin/ai-for-justice)** · 📄 **[Full Report](https://github.com/xiangdilin/ai-for-justice/blob/main/reports/analyzing_exonerations.pdf)** · 📦 **[kernel-ssnmf Package](./projects/ai-for-justice/kernel_ssnmf)** (algorithms only, synthetic data)
 
 ---
 

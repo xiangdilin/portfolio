@@ -21,28 +21,29 @@ It also includes interactive web applications I built out of personal interest a
 
 ---
 
-### 1. Mapping Global Aquaculture Ponds — Satellite Imagery & Machine Learning
+### 1. Mapping Aquaculture Ponds with Satellite Imagery and Machine Learning
 
 **Focus:** Geospatial Machine Learning · Remote Sensing · Earth Foundation Models · Model Evaluation
 
-Understanding where aquaculture expands is important for studying food production, land-use change, and coastal ecosystem loss. I worked in a three-person team with researchers from the **Stanford Doerr School of Sustainability** to map aquaculture ponds using satellite imagery. 
+Aquaculture ponds are expanding into cropland, mangroves and coastal wetlands, but existing pond maps disagree and rarely cover regions outside Asia. Through **Stanford ICME Xplore**, I worked as Implementation Lead in a three-person team, advised by researchers in Stanford's Department of Earth System Science, to map individual ponds at 10 m resolution.
 
-We harmonized **four published aquaculture datasets** into a common 10-meter grid and compared engineered Sentinel-1/2 features with **Google AlphaEarth embeddings** for pixel-level classification. We also constructed an independent evaluation dataset of **12 manually annotated sites across six continents** to assess how well the models generalized to new geographic regions.
+We harmonized **four published pond datasets** onto a common 10 m grid as training labels and compared engineered Sentinel-1/2 features with **Google AlphaEarth embeddings** for pixel-level classification. To test transfer to new regions, we evaluated on **hand-labeled 1 km tiles across six continents**, kept out of training by a 10 km buffer.
 
-LightGBM achieved an **F1 score of 0.934 in spatial cross-validation and 0.953 on the development set**. However, independent evaluation revealed substantial overprediction around natural water bodies, highlighting the importance of spatial context and label quality in large-scale geospatial modeling.
+Against the harmonized labels, LightGBM reached an **F1 of 0.934 in spatial cross-validation and 0.953 on the development set**. On the hand-labeled tiles, performance dropped sharply, with frequent false positives on natural water bodies: in-distribution scores overstated how well the models transfer, and pixel-level features alone struggle to separate ponds from other water.
 
 **My contributions**
 
-- Implemented and evaluated **LightGBM** using 64-dimensional AlphaEarth embeddings, benchmarking its performance against Random Forest under consistent training and evaluation conditions
-- Conducted **5-fold spatial cross-validation** and **leave-one-region-out (LORO) evaluation** to assess geographic generalization and distribution shifts
-- Investigated targeted negative sampling to reduce false positives, improving river and reservoir specificity from **75% to 95%** in Rondônia, Brazil, while quantifying the associated decline in pond recall
-- Developed manual annotation guidelines and contributed to the construction of an independent geospatial test dataset using **QGIS**
-- Analyzed regional prediction errors and identified limitations of pixel-level classification for distinguishing aquaculture ponds from other water bodies
+- Implemented **LightGBM** on 64-dimensional AlphaEarth embeddings and benchmarked it against random forests under the same training and evaluation setup
+- Ran **5-fold spatial cross-validation** and **leave-one-region-out (LORO)** evaluation to measure performance under geographic distribution shift
+- Tested targeted negative sampling to reduce false positives on rivers and reservoirs in a held-out region, and quantified the trade-off with pond recall
+- Annotated evaluation tiles in Europe and South America in **QGIS** and reconciled the team's labeling guide with its annotation SOP
+- Analyzed regional errors and identified where pixel-level classification fails to distinguish ponds from other water bodies
+
+**Now:** first-author paper in preparation for IGARSS 2027, comparing the classifiers with a simple water-frequency baseline on the hand-labeled tiles, with paired per-tile statistics, pond-area bias and failure diagnosis.
 
 **Tech:** Python · LightGBM · scikit-learn · Google Earth Engine · AlphaEarth · Sentinel-1/2 · QGIS · Spatial Cross-Validation
 
-📁 **[Project Repo](https://github.com/xiangdilin/aquaculture-mapping)** · 📄 **[Full Report](https://github.com/xiangdilin/aquaculture-mapping/blob/main/report.pdf)**
-
+*Code and report available on request.*
 ---
 
 ### 2. AI for Justice: Detecting Patterns in Wrongful Convictions

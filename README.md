@@ -42,6 +42,7 @@ Against the harmonized labels, LightGBM reached an **F1 of 0.934 in spatial cros
 **Now:** first-author paper in preparation for IGARSS 2027, comparing the classifiers with a simple water-frequency baseline on the hand-labeled tiles, with paired per-tile statistics, pond-area bias and failure diagnosis.
 
 **Tech:** Python · LightGBM · scikit-learn · Google Earth Engine · AlphaEarth · Sentinel-1/2 · QGIS · Spatial Cross-Validation
+
 ---
 
 ### 2. AI for Justice: Detecting Patterns in Wrongful Convictions

@@ -62,7 +62,7 @@ I implemented and evaluated **Semi-NMF, Convex NMF, SSNMF, and Kernel SSNMF**, i
 
 **Tech:** Python · Machine Learning · Dimensionality Reduction · Kernel Methods · LLM Embeddings · SVM
 
-📁 **[Project Repo](https://github.com/xiangdilin/ai-for-justice)** · 📄 **[Full Report](https://github.com/xiangdilin/ai-for-justice/blob/main/reports/analyzing_exonerations.pdf)** · 📦 **[kernel-ssnmf Package](./projects/ai-for-justice/kernel_ssnmf)** (algorithms only, synthetic data)
+**[Project Repo](https://github.com/xiangdilin/ai-for-justice)** · **[Full Report](https://github.com/xiangdilin/ai-for-justice/blob/main/reports/analyzing_exonerations.pdf)** · **[kernel-ssnmf Package](./projects/ai-for-justice/kernel_ssnmf)** (algorithms only, synthetic data)
 
 ---
 
@@ -82,7 +82,7 @@ NMF was used to uncover latent patterns in symptoms and identify factors associa
 
 **Tech:** Python · NMF · Neural NMF · Anomaly Detection · Logistic Regression · Classification · Network Analysis
 
-📁 **[Project Folder](https://github.com/xiangdilin/portfolio/tree/main/projects/ai-for-health)** · 📄 **[Full Report](./projects/ai-for-health/REU_2023_AI_for_Health.pdf)** · 📦 **[wssnmtf Package](./projects/ai-for-health/wssnmtf)** (community detection only, synthetic data) · 🔒 **Analysis code is not public due to data sensitivity.**
+**[Project Folder](https://github.com/xiangdilin/portfolio/tree/main/projects/ai-for-health)** · **[Full Report](./projects/ai-for-health/REU_2023_AI_for_Health.pdf)** · **[wssnmtf Package](./projects/ai-for-health/wssnmtf)** (community detection only, synthetic data) · **Analysis code is not public due to data sensitivity.**
 
 ---
 
@@ -104,7 +104,7 @@ We compared **k-NN, Linear Regression, Support Vector Regression, Neural Network
 
 **Tech:** Python · scikit-learn · TensorFlow/Keras · Lasso · RFE · PCA · SVR · k-NN · Clustered Linear Regression · Community Detection
 
-📁 **[Project Folder](https://github.com/xiangdilin/portfolio/tree/main/projects/insurance-premiums-prediction)** · 📄 **[Full Report](./projects/insurance-premiums-prediction/Project_Report.pdf)** · 💻 **[Code](./projects/insurance-premiums-prediction/predicting_premiums.ipynb)**
+**[Project Folder](https://github.com/xiangdilin/portfolio/tree/main/projects/insurance-premiums-prediction)** · **[Full Report](./projects/insurance-premiums-prediction/Project_Report.pdf)** · **[Code](./projects/insurance-premiums-prediction/predicting_premiums.ipynb)**
 
 ---
 
@@ -127,7 +127,7 @@ The project combined **Louvain and Leiden community detection**, multilayer **WS
 
 **Tech:** Python · NetworkX · Community Detection · Louvain · Leiden · NMTF · Centrality Measures · Epidemic Simulation
 
-📁 **[Project Folder](https://github.com/xiangdilin/portfolio/tree/main/projects/network-analysis)** · 📄 **[Full Report](./projects/network-analysis/Temporal_Avian_Contact_Networks_for_Epidemic_Simulation_and_Prediction.pdf)** · 💻 **[Code](./projects/network-analysis/code_files)**
+**[Project Folder](https://github.com/xiangdilin/portfolio/tree/main/projects/network-analysis)** · **[Full Report](./projects/network-analysis/Temporal_Avian_Contact_Networks_for_Epidemic_Simulation_and_Prediction.pdf)** · **[Code](./projects/network-analysis/code_files)**
 
 ---
 
@@ -149,7 +149,7 @@ The project explored how classical image-processing techniques can reproduce vis
 
 **Tech:** MATLAB · Image Processing · Histogram Analysis · Filtering · Edge Detection · Color Manipulation
 
-📁 **[Project Folder](https://github.com/xiangdilin/portfolio/tree/main/projects/mathematical-imaging)** · 📄 **[Full Report](./projects/mathematical-imaging/Artificial_Painting_Toolbox.pdf)** · 💻 **[Code](./projects/mathematical-imaging/code_files)**
+**[Project Folder](https://github.com/xiangdilin/portfolio/tree/main/projects/mathematical-imaging)** · **[Full Report](./projects/mathematical-imaging/Artificial_Painting_Toolbox.pdf)** · **[Code](./projects/mathematical-imaging/code_files)**
 
 ---
 

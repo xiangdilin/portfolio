@@ -13,7 +13,7 @@ It also includes interactive web applications I built out of personal interest a
 | # | Project | Area | Key Methods |
 |---|---------|------|-------------|
 | 1 | [Mapping Global Aquaculture Ponds](#1-mapping-aquaculture-ponds-with-satellite-imagery-and-machine-learning) | Remote Sensing · Geospatial ML | Sentinel-1/2, AlphaEarth, Random Forest, LightGBM, Spatial Cross-Validation |
-| 2 | [AI for Justice: Detecting Patterns in Wrongful Convictions](#2-ai-for-justice-detecting-patterns-in-wrongful-convictions) | NLP · Classification | Kernel SSNMF, LLM Embeddings, SVM |
+| 2 | [AI for Justice: Analyzing Wrongful Convictions with LLMs and Matrix Factorization](#2-ai-for-justice-analyzing-wrongful-convictions-with-llms-and-matrix-factorization) | NLP · Applied Machine Learning | Kernel SSNMF, LLM Embeddings, Dimensionality Reduction, SVM |
 | 3 | [Machine Learning Analysis of Lyme Disease Data](#3-machine-learning-analysis-of-lyme-disease-data) | Health ML · Network Analysis | NMF, Anomaly Detection, Community Detection |
 | 4 | [Predicting Health Insurance Premiums](#4-predicting-health-insurance-premiums--regression-modeling--feature-selection) | Regression · Feature Selection | Lasso, RFE, SVR, Neural Networks, Clustered Linear Regression |
 | 5 | [Temporal Avian Contact Networks](#5-temporal-avian-contact-networks--community-detection--epidemic-simulation) | Network Science | Louvain, Leiden, WSSNMTF, Epidemic Simulation |
@@ -45,24 +45,28 @@ Against the harmonized labels, LightGBM reached an **F1 of 0.934 in spatial cros
 
 ---
 
-### 2. AI for Justice: Detecting Patterns in Wrongful Convictions
+### 2. AI for Justice: Analyzing Wrongful Convictions with LLMs and Matrix Factorization
 
-**Focus:** Machine Learning · NLP · LLM Embeddings · Dimensionality Reduction · Classification
+**Focus:** Applied Machine Learning · NLP · LLM Embeddings · Matrix Factorization · Kernel Methods
 
-Developed an AI-based analytical framework to support innocence organizations in investigating potential wrongful convictions. Using a dataset of **140 murder cases across 39 U.S. states**, we explored how machine learning could identify patterns and features associated with exonerated and non-exonerated cases.
+As part of the **2024 UCLA Computational and Applied Mathematics REU**, I worked with The Innocence Center and the University of Pennsylvania’s Quattrone Center to investigate patterns associated with wrongful convictions and exonerations.
 
-I implemented and evaluated **Semi-NMF, Convex NMF, SSNMF, and Kernel SSNMF**, including a novel kernel-based extension designed to handle mixed-sign LLM embeddings. The resulting low-dimensional representations were evaluated using SVM classification, with Kernel SSNMF demonstrating improved classification performance across different topic dimensions.
+Our team compiled **140 murder cases across 39 U.S. states** and generated 1,536-dimensional embeddings from LLM-generated summaries of court opinions. We investigated how different summarization prompts affected classification performance, observing a **25-percentage-point difference in median accuracy** between outcome-focused and eyewitness testimony summaries using Convex NMF.
+
+To accommodate mixed-sign embeddings and incorporate partial label information, we developed **Convex Kernel Semi-Supervised Nonnegative Matrix Factorization (Kernel SSNMF)**. The proposed method outperformed conventional Convex NMF and SSNMF in our classification experiments, particularly with polynomial kernels.
 
 **My contributions**
 
-* Developed **Convex Kernel Semi-Supervised NMF (Kernel SSNMF)**
-* Worked with **LLM embeddings** and high-dimensional representations
-* Conducted SVM-based classification and model evaluation
-* Analyzed model performance and interpretability in the context of wrongful-conviction investigations
+* Co-developed Kernel SSNMF, derived multiplicative update rules, and contributed to the mathematical convergence analysis.
+* Implemented and benchmarked Semi-NMF, Convex NMF, SSNMF, and Kernel SSNMF on legal embeddings and gene expression datasets.
+* Developed a reconstruction-based approach for projecting unseen samples into learned latent spaces for SVM classification.
+* Evaluated classification performance across kernel functions, latent dimensions, and train-test splits.
 
-**Tech:** Python · Machine Learning · Dimensionality Reduction · Kernel Methods · LLM Embeddings · SVM
+Following the REU, my teammate Anshuman Singh extended our research through additional classification and clustering experiments and an investigation of demographic bias in legal embeddings. Both reports are available below.
 
-**[Project Repo](https://github.com/xiangdilin/ai-for-justice)** · **[Full Report](https://github.com/xiangdilin/ai-for-justice/blob/main/reports/analyzing_exonerations.pdf)** · **[kernel-ssnmf Package](./projects/ai-for-justice/kernel_ssnmf)** (algorithms only, synthetic data)
+**Tech:** Python · NumPy · Scikit-learn · OpenAI Embeddings · NMF · SVM · Kernel Methods
+
+**[Project Repo](https://github.com/xiangdilin/ai-for-justice)** · **[2024 REU Report](https://github.com/xiangdilin/ai-for-justice/blob/main/reports/reu_2024.pdf)** · **[Extended Report](https://github.com/xiangdilin/ai-for-justice/blob/main/reports/analyzing_exonerations.pdf)** · **[kernel-ssnmf Package](./projects/ai-for-justice/kernel_ssnmf)** (algorithms only, synthetic data)
 
 ---
 

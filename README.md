@@ -25,7 +25,7 @@ It also includes interactive web applications I built out of personal interest a
 
 **Focus:** Geospatial Machine Learning · Remote Sensing · Earth Foundation Models · Model Evaluation
 
-Aquaculture ponds are expanding into cropland, mangroves and coastal wetlands, but existing pond maps disagree and rarely cover regions outside Asia. Through **Stanford ICME Xplore**, I worked as Implementation Lead in a three-person team, advised by researchers in Stanford's Department of Earth System Science, to map individual ponds at 10 m resolution.
+Aquaculture ponds are expanding into cropland, mangroves and coastal wetlands, but existing pond maps disagree and rarely cover regions outside Asia. At Stanford, I worked as Implementation Lead in a three-person team, advised by researchers in Stanford's Department of Earth System Science, to map individual ponds at 10 m resolution.
 
 We harmonized **four published pond datasets** onto a common 10 m grid as training labels and compared engineered Sentinel-1/2 features with **Google AlphaEarth embeddings** for pixel-level classification. To test transfer to new regions, we evaluated on **hand-labeled 1 km tiles across six continents**, kept out of training by a 10 km buffer.
 
@@ -39,7 +39,7 @@ Against the harmonized labels, LightGBM reached an **F1 of 0.934 in spatial cros
 - Annotated evaluation tiles in Europe and South America in **QGIS** and reconciled the team's labeling guide with its annotation SOP
 - Analyzed regional errors and identified where pixel-level classification fails to distinguish ponds from other water bodies
 
-**Now:** first-author paper in preparation for IGARSS 2027, comparing the classifiers with a simple water-frequency baseline on the hand-labeled tiles, with paired per-tile statistics, pond-area bias and failure diagnosis.
+**Now:** first-author paper in preparation for IGARSS 2027, comparing the classifiers with a simple water-frequency baseline on the hand-labeled tiles, with paired per-tile statistics, pond-area bias and failure diagnosis. Code repository is currently private.
 
 **Tech:** Python · LightGBM · scikit-learn · Google Earth Engine · AlphaEarth · Sentinel-1/2 · QGIS · Spatial Cross-Validation
 

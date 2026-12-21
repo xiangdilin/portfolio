@@ -39,7 +39,7 @@ Against the harmonized labels, LightGBM reached an **F1 of 0.934 in spatial cros
 - Annotated evaluation tiles in Europe and South America in **QGIS** and reconciled the team's labeling guide with its annotation SOP
 - Analyzed regional errors and identified where pixel-level classification fails to distinguish ponds from other water bodies
 
-**Now:** first-author paper in preparation for IGARSS 2027, comparing the classifiers with a simple water-frequency baseline on the hand-labeled tiles, with paired per-tile statistics, pond-area bias and failure diagnosis. Code repository is currently private.
+**Now:** first-author paper in preparation for IGARSS 2027, comparing the classifiers with a simple water-frequency baseline on the hand-labeled tiles, with paired per-tile statistics, pond-area bias and failure diagnosis. **Code repository is currently private.**
 
 **Tech:** Python · LightGBM · scikit-learn · Google Earth Engine · AlphaEarth · Sentinel-1/2 · QGIS · Spatial Cross-Validation
 

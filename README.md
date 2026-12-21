@@ -12,7 +12,7 @@ It also includes interactive web applications I built out of personal interest a
 
 | # | Project | Area | Key Methods |
 |---|---------|------|-------------|
-| 1 | [Mapping Global Aquaculture Ponds](#1-mapping-global-aquaculture-ponds--satellite-imagery--machine-learning) | Remote Sensing · Geospatial ML | Sentinel-1/2, AlphaEarth, Random Forest, LightGBM, Spatial Cross-Validation |
+| 1 | [Mapping Global Aquaculture Ponds](#1-mapping-aquaculture-ponds-with-satellite-imagery-and-machine-learning) | Remote Sensing · Geospatial ML | Sentinel-1/2, AlphaEarth, Random Forest, LightGBM, Spatial Cross-Validation |
 | 2 | [AI for Justice: Detecting Patterns in Wrongful Convictions](#2-ai-for-justice-detecting-patterns-in-wrongful-convictions) | NLP · Classification | Kernel SSNMF, LLM Embeddings, SVM |
 | 3 | [Machine Learning Analysis of Lyme Disease Data](#3-machine-learning-analysis-of-lyme-disease-data) | Health ML · Network Analysis | NMF, Anomaly Detection, Community Detection |
 | 4 | [Predicting Health Insurance Premiums](#4-predicting-health-insurance-premiums--regression-modeling--feature-selection) | Regression · Feature Selection | Lasso, RFE, SVR, Neural Networks, Clustered Linear Regression |
